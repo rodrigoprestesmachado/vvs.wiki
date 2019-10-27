@@ -1,0 +1,4 @@
+PMD
+Junit
+Selenium
+Maven
