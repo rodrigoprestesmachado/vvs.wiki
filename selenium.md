@@ -33,7 +33,7 @@ O Selenium Side Runner é uma aplicação que permite chamar a execução de um 
 `sudo npm install -g selenium-side-runner`
 
 ### Instalação do driver para Firefox ou Chrome
-Firefox: `sudo npm install -g edgedriver`
+Firefox: `sudo npm install -g geckodriver`
 
 Chrome: `sudo npm install -g chromedriver`
 
