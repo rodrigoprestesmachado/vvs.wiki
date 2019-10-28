@@ -42,5 +42,6 @@ Chrome: `sudo npm install -g chromedriver`
 
 `selenium-side-runner -c "browserName=chrome"` [IFRS.side](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/ifrs.side)
 
+**NOTA:** não execute o selenium-side-runner com o sudo!
 
 
