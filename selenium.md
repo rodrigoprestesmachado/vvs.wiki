@@ -56,7 +56,7 @@ Logo, escolha a linguagem “Junit” para poder obter um código em Java.
 
 Agora, temos que compilar a classe para que possamos executar o código. A classe que obtivemos da IDE possui duas dependências: (1) Junit 4 e (2) Selenium Java. O Junit 4 pode ser obtido no repositório do [Maven](https://mvnrepository.com) em [Junit 4](https://mvnrepository.com/artifact/junit/junit) e o [Selenium Java](https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java).
 
-Alternativamente, pode-se adicionar no `pom.xml` as seguintes dependências:
+Apesar de existir nas IDE ferramentas gráficas, pode-se adicionar as dependências de maneira manual no `pom.xml`:
 
 ```xml
 <dependencies>
