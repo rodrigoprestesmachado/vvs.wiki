@@ -77,6 +77,8 @@ Por padrão, o código em Java utiliza o Chrome Driver para executar os testes. 
 
 Como exemplo, o código Java gerado para [submarino.side](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/code/submarino.side) pode ser observado no arquivo [IPhone11.java](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/code/IPhone11Test.java). Um projeto do Java no Eclipse já configurado para rodar testes do Selenium com o Junit pode ser baixado no [repositório](https://github.com/rodrigoprestesmachado/vvs/tree/master/selenium/code/SeleniumJunit).
 
+Para executar o projeto do Eclipse na linha de comando, siga o tutorial do [Junit](https://github.com/rodrigoprestesmachado/vvs/wiki/Junit)
+
 
 
 
