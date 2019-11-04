@@ -38,10 +38,60 @@ Firefox: `sudo npm install -g geckodriver`
 Chrome: `sudo npm install -g chromedriver`
 
 ### Finalmente para executar o Side Runner no Firefox ou Chrome
-`selenium-side-runner -c "browserName=firefox"` [IFRS.side](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/ifrs.side)
+`selenium-side-runner -c "browserName=firefox"` [ifrs.side](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/code/ifrs.side)
 
-`selenium-side-runner -c "browserName=chrome"` [IFRS.side](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/ifrs.side)
+`selenium-side-runner -c "browserName=chrome"` [ifrs.side](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/code/ifrs.side)
 
 **NOTA:** não execute o selenium-side-runner com o sudo!
+
+## Selenium e Junit
+
+Para rodar casos/suíte de teste do Selenium por intermédio do Junit, temos que primeiro exportar o teste da IDE, conforme ilustra os passos um e dois da imagem abaixo:
+
+![](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/img/SeleniumJunitExport.png)
+
+Logo, escolha a linguagem “Junit” para poder obter um código em Java.
+
+![](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/img/SeleniumJunit.png)
+
+Agora, temos que compilar a classe para que possamos executar o código. A classe que obtivemos da IDE possui duas dependências: (1) Junit 4 e (2) Selenium Java. O Junit 4 pode ser obtido no repositório do [Maven](https://mvnrepository.com) em [Junit 4](https://mvnrepository.com/artifact/junit/junit) e o [Selenium Java](https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java).
+
+Alternativamente, pode-se adicionar no `pom.xml` as seguintes dependências:
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>junit</groupId>
+  	<artifactId>junit</artifactId>
+  	<version>4.13-rc-1</version>
+    </dependency>
+    <dependency>
+        <groupId>org.seleniumhq.selenium</groupId>
+  	<artifactId>selenium-java</artifactId>
+  	<version>4.0.0-alpha-3</version>
+    </dependency>
+</dependencies>
+```
+
+Por padrão, o código em Java utiliza o Chrome Driver para executar os testes. Assim, certifique-se que o Chrome e o Chrome Driver estão instalados. Instruções de como instalar o Chrome Driver podem ser obtidas em [ChromeDriver](https://github.com/SeleniumHQ/selenium/wiki/ChromeDriver)
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
 
 
