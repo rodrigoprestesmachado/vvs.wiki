@@ -75,7 +75,7 @@ Alternativamente, pode-se adicionar no `pom.xml` as seguintes dependências:
 
 Por padrão, o código em Java utiliza o Chrome Driver para executar os testes. Assim, certifique-se que o Chrome e o Chrome Driver estão instalados. Instruções de como instalar o Chrome Driver podem ser obtidas em [ChromeDriver](https://github.com/SeleniumHQ/selenium/wiki/ChromeDriver).
 
-Como exemplo, o código Java gerado para [submarino.side](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/code/submarino.side) pode ser observado no arquivo [IPhone11.java](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/code/IPhone11Test.java).
+Como exemplo, o código Java gerado para [submarino.side](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/code/submarino.side) pode ser observado no arquivo [IPhone11.java](https://github.com/rodrigoprestesmachado/vvs/blob/master/selenium/code/IPhone11Test.java). Um projeto do Java no Eclipse já configurado para rodar testes do Selenium com o Junit pode ser baixado no [repositório](https://github.com/rodrigoprestesmachado/vvs/tree/master/selenium/code/SeleniumJunit).
 
 
 
